@@ -14,21 +14,11 @@ Python • Flask • SQLite • Jinja2 • HTML • CSS
 
 Bookings are stored in a local SQLite database (bookings.db, created automatically on first run) with these columns: id, name, phone, bike_model, reg_no, service, service_date, notes, status, created_at.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-
-🎯 Features
-Home page with services, prices, and a hero banner
-Online booking form with server-side validation (name, 10-digit mobile number, bike model, service, and a date that is today or later)
-Booking confirmation page with a booking number
-"Track my bike" page: look up bookings by mobile number
-Staff login and bookings dashboard
-Status updates: Pending • In progress • Ready • Delivered • Cancelled
-Responsive layout for mobile and desktop
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-📄 Pages
+📈 Dashboard Pages
+
 Home (/)
 Book a Service (/book)
 Booking Confirmation (/confirmation/<id>)
@@ -37,6 +27,8 @@ Staff Login (/admin/login)
 Admin Bookings Dashboard (/admin)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+📂 Project Structure
 
 bike_service/
 ├── app.py
