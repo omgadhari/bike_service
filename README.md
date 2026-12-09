@@ -16,16 +16,6 @@ Bookings are stored in a local SQLite database (bookings.db, created automatical
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-🔧 Services Offered
-Service	Price	Time
-General service	₹899	3 hours
-Full service	₹1,999	6 hours
-Brake service	₹599	1.5 hours
-Tyre and wheel care	₹499	1 hour
-Engine diagnostics	₹749	2 hours
-Wash and polish	₹399	1 hour
-
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 🎯 Features
 Home page with services, prices, and a hero banner
@@ -48,7 +38,6 @@ Admin Bookings Dashboard (/admin)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-📂 Project Structure
 bike_service/
 ├── app.py
 ├── requirements.txt
@@ -78,7 +67,6 @@ Install dependencies: pip install -r requirements.txt
 Run the app: python app.py
 Open http://127.0.0.1:5000
 
-Staff page: http://127.0.0.1:5000/admin (default password admin123). Before deploying, set the ADMIN_PASSWORD and SECRET_KEY environment variables to your own values.
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
