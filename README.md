@@ -1,101 +1,87 @@
-Bike Service Booking & Cancellation Analysis Dashboard
-📌 Project Overview
+🏍️ Machine Love Garage – Bike Service Booking Website
 
-This project focuses on analyzing bike service bookings and identifying cancellation patterns using Data Analytics tools.
+A web application for a motorcycle service garage. Customers can browse services and prices, book a slot online, and track their bike's service status. Staff can manage all bookings from a password-protected admin page.
 
-The main objective is to understand booking behavior, analyze service types, compare service revenue across locations, and gain insights into cancelled bookings through data analysis and an interactive Power BI dashboard.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-🎯 Project Objectives
-Analyze bike service booking data.
-Identify completed and cancelled bookings.
-Calculate cancellation percentage.
-Analyze bookings based on service types.
-Understand location-wise booking trends.
-Analyze monthly booking patterns.
-Visualize key business insights through Power BI.
-🛠️ Technologies Used
-Python – Data analysis and data cleaning.
-Pandas & NumPy – Data manipulation and preprocessing.
-Matplotlib & Seaborn – Data visualization.
-MySQL – Data storage and SQL-based analysis.
-Power BI – Interactive dashboard creation.
-Jupyter Notebook – Python development environment.
-📂 Dataset Information
+🛠️ Tools
 
-The project uses a dataset containing [5,000] bike service booking records with the following columns:
+Python • Flask • SQLite • Jinja2 • HTML • CSS
 
-Column Name	Description
-Booking_ID	Unique booking identifier
-Customer_ID	Customer identifier
-Mechanic_ID	Mechanic identifier
-Service_Amount	Amount charged for the service
-Location	Garage branch / area
-Service_Type	Type of service (General, Full, Brake, Tyre, Engine, Wash)
-Service_Date	Date of service
-Booking_Status	0 = Completed, 1 = Cancelled
-🔍 Project Workflow
-1. Data Generation & Collection
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Created a bike service booking dataset containing [5,000] records for analysis.
+📊 Data
 
-2. Data Cleaning Using Python
-Checked missing values.
-Removed duplicate records.
-Converted service dates into datetime format.
-Explored dataset using Pandas.
-3. SQL Analysis Using MySQL
+Bookings are stored in a local SQLite database (bookings.db, created automatically on first run) with these columns: id, name, phone, bike_model, reg_no, service, service_date, notes, status, created_at.
 
-Performed SQL queries to analyze:
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Total number of bookings.
-Service-type-wise bookings.
-Location-wise booking analysis.
-Monthly booking trends.
-Completed and cancelled booking counts.
-Top customers and mechanics.
-Average, maximum, and minimum service amounts.
-4. Power BI Dashboard
+🔧 Services Offered
+Service	Price	Time
+General service	₹899	3 hours
+Full service	₹1,999	6 hours
+Brake service	₹599	1.5 hours
+Tyre and wheel care	₹499	1 hour
+Engine diagnostics	₹749	2 hours
+Wash and polish	₹399	1 hour
 
-Created an interactive dashboard with:
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Total Bookings
-Cancelled Bookings
-Cancellation Percentage
-Total Service Revenue
-Service Type Analysis
-Location-wise Booking Analysis
-Monthly Booking Trend
-Completed vs Cancelled Booking Analysis
-📊 Key Project Insights
+🎯 Features
+Home page with services, prices, and a hero banner
+Online booking form with server-side validation (name, 10-digit mobile number, bike model, service, and a date that is today or later)
+Booking confirmation page with a booking number
+"Track my bike" page: look up bookings by mobile number
+Staff login and bookings dashboard
+Status updates: Pending • In progress • Ready • Delivered • Cancelled
+Responsive layout for mobile and desktop
 
-Based on the analyzed dataset:
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Total Bookings: [5,000]
-Completed Bookings: [____]
-Cancelled Bookings: [____]
-Cancellation Percentage: [__]%
-Completed Booking Percentage: [__]%
+📄 Pages
+Home (/)
+Book a Service (/book)
+Booking Confirmation (/confirmation/<id>)
+Track My Bike (/track)
+Staff Login (/admin/login)
+Admin Bookings Dashboard (/admin)
 
-The dashboard helps understand booking distribution, service preferences, location-wise activity, and cancellation patterns.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-📈 Dashboard Preview
+📂 Project Structure
+bike_service/
+├── app.py
+├── requirements.txt
+├── README.md
+├── static/
+│   ├── css/style.css
+│   └── images/
+│       ├── hero.jpg
+│       └── original.png
+└── templates/
+    ├── base.html
+    ├── index.html
+    ├── book.html
+    ├── confirmation.html
+    ├── track.html
+    ├── login.html
+    └── admin.html
 
-The Power BI dashboard provides a visual overview of bike service bookings and cancellation analysis using cards, charts, graphs, and interactive filters.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+    
+🚀 How to Run
+Clone the repository and open the folder in VS Code
+Create and activate a virtual environment:
+Windows: python -m venv venv then venv\Scripts\activate
+Mac/Linux: python3 -m venv venv then source venv/bin/activate
+Install dependencies: pip install -r requirements.txt
+Run the app: python app.py
+Open http://127.0.0.1:5000
 
-💡 Skills Gained
-Data Cleaning and Preprocessing
-Exploratory Data Analysis (EDA)
-Python Programming
-SQL Query Writing
-Data Visualization
-Power BI Dashboard Development
-Business Data Analysis
-🚀 Conclusion
+Staff page: http://127.0.0.1:5000/admin (default password admin123). Before deploying, set the ADMIN_PASSWORD and SECRET_KEY environment variables to your own values.
 
-This project demonstrates how Python, MySQL, and Power BI can be used together to analyze bike service booking data and identify cancellation patterns.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-It helped me gain practical experience in data analytics, SQL querying, data visualization, and dashboard development.
+👤 Author
 
-Project Category: Automobile Service | Data Analytics | Booking Analysis
-
-Developed using: Python, MySQL, and Power BI
+Om Gadhari
